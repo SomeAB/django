@@ -390,6 +390,13 @@ Utilities
 
 .. _backwards-incompatible-5.2:
 
+:mod:`django.shortcuts`
+~~~~~~~~~~~~~~~~~~~~~~~
+
+* The new :func:`django.shortcuts.make_toast` function returns ``'toast'``.
+
+* Test addition to the docs for the test function `make_toast()`
+
 Backwards incompatible changes in 5.2
 =====================================
 
